@@ -219,7 +219,7 @@
       </form>
 
       <div class="demo-creds">
-        <div class="demo-title">Demo accounts <small>(click to fill username)</small></div>
+        <div class="demo-title">Demo accounts <small>(click to fill)</small></div>
         <button type="button" class="demo-row demo-disabled" disabled title="Admin login is restricted">
           <span><b>admin</b> / ••••••••</span><em>restricted</em>
         </button>
@@ -234,7 +234,7 @@
         document.querySelectorAll(".demo-row").forEach(function (row) {
           row.addEventListener("click", function () {
             document.getElementById("usernameinput").value = row.dataset.user;
-            document.getElementById("password").focus();
+            document.getElementById("password").value = row.dataset.pass;
           });
         });
       </script>
