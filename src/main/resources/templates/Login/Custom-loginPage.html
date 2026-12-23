@@ -7,8 +7,8 @@
   <title>Login</title>
 <!--  <link rel="stylesheet" href="../../static/style.css" type="text/css" th:href="@{/style.css}"  />-->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous" />
-
-    <style>
+<!--  <link th:href = "@{/src/main/resources/static/css/style.css}" rel="stylesheet" type="text/plain" >-->
+  <style>
       *{
     /* border: 1px solid red; */
     overflow: hidden;
@@ -144,6 +144,33 @@
           flex: 1;
           }
 
+          .demo-creds{
+              display: flex;
+              flex-direction: column;
+              gap: 6px;
+              padding-top: 15px;
+              border-top: 1px solid rgba(0,0,0,0.25);
+              font-size: 14px;
+          }
+          .demo-title{ font-weight: 700; }
+          .demo-title small{ font-weight: 400; color: #444; }
+          .demo-row{
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              width: 100%;
+              padding: 6px 10px;
+              border: 1px solid rgba(0,0,0,0.25);
+              border-radius: 5px;
+              background: rgba(255,255,255,0.7);
+              cursor: pointer;
+              text-align: left;
+          }
+          .demo-row:hover{ background: #e6f6ef; }
+          .demo-disabled, .demo-disabled:hover{ background: #d6d6d6; color: #888; cursor: not-allowed; }
+          .demo-disabled em{ color: #888; }
+          .demo-row em{ color: #555; font-size: 12px; }
+
           #usernameinput{
 <!--          width:85%;-->
           margin-right: 20px;
@@ -190,6 +217,27 @@
 
 
       </form>
+
+      <div class="demo-creds">
+        <div class="demo-title">Demo accounts <small>(click to fill username)</small></div>
+        <button type="button" class="demo-row demo-disabled" disabled title="Admin login is restricted">
+          <span><b>admin</b> / ••••••••</span><em>restricted</em>
+        </button>
+        <button type="button" class="demo-row" data-user="manager" data-pass="manager123">
+          <span><b>manager</b> / manager123</span><em>view, add, edit</em>
+        </button>
+        <button type="button" class="demo-row" data-user="employee" data-pass="employee123">
+          <span><b>employee</b> / employee123</span><em>view only</em>
+        </button>
+      </div>
+      <script>
+        document.querySelectorAll(".demo-row").forEach(function (row) {
+          row.addEventListener("click", function () {
+            document.getElementById("usernameinput").value = row.dataset.user;
+            document.getElementById("password").focus();
+          });
+        });
+      </script>
     </div>
   </div>
 </div>

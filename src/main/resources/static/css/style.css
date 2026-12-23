@@ -1,8 +1,3 @@
-*{
-    /* border: 1px solid red; */
-    overflow: hidden;
-}
-
 .background{
     width: 100%;
     height: 100%;
@@ -13,9 +8,9 @@
     background-attachment: fixed;
     background-position: center center;
 }
-
-/* --------------- Login/Register Form --------------------------- */
-
+*{
+    overflow: hidden;
+}
 .container{
     width: 100%;
     height: 100%;
@@ -25,7 +20,6 @@
     justify-content: center;
     align-items: center;
 }
-
 .form-container{
     width: 370px;
     height: fit-content;
@@ -39,7 +33,6 @@
     background: linear-gradient(to top left, #ffffff,#ffffff33);
     backdrop-filter: blur(8px);
 }
-
 .form-type-header{
     width: 100%;
     padding: 10px 20px;
@@ -50,7 +43,6 @@
     font-weight: 700;
     transform: scale(1.5,1.5);
 }
-
 .alert-container-form{
     height: 50px;
     border-top-right-radius: 10px;
@@ -60,22 +52,17 @@
     justify-content: center;
     color: white;
 }
-
 .error{
     background-color: rgb(231, 52, 52);
 }
-
 .success{
     background-color: rgb(52, 192, 69);
 }
-
-
 .input-container{
     display: flex;
     flex-direction: column;
     gap: 30px;
 }
-
 .input-field{
     height: 40px;
     padding: 7px;
@@ -86,7 +73,6 @@
     border: none;
     box-shadow: 0 0 0 3px hsla(193, 61%, 53%, 0.8);
 }
-
 .btn-container{
     display: flex;
     flex-direction: column;
@@ -95,7 +81,6 @@
     gap: 30px;
     width: 100%;
 }
-
 .login-btn{
     border: none;
     width: 50%;
@@ -107,13 +92,9 @@
 .login-btn:hover{
     background-color: rgb(34, 177, 130);
 }
-
 .form-atag{
     text-decoration: none;
 }
-
-/* --------------- Employee Register Form --------------------------- */
-
 .container-emp-form{
     width: 100%;
     height: 100%;
@@ -125,7 +106,6 @@
     justify-content: center;
     gap: 100px;
 }
-
 .header-title{
     width: 80%;
     display: flex;
@@ -134,7 +114,6 @@
     font-weight: 800;
     transform: scale(1.7,1.7);
 }
-
 .employee-register-form{
     width: 90%;
     height: fit-content;
@@ -148,12 +127,10 @@
     border: 2px solid balck;
     box-shadow: 0px -25px 20px -20px rgba(0, 0, 0, 0.45), 25px 0px 20px -20px rgba(0,0,0,0.45), 0px 25px 20px -20px rgba(0,0,0,0.45),-25px 0px 20px -20px rgba(0,0,0,0.45);
 }
-
 .form-type-header-emp{
     font-weight: 400;
     font-size: x-large;
 }
-
 .input-container-emp{
     width: 100%;
     display: flex;
@@ -162,7 +139,6 @@
     justify-content: center;
     gap: 30px;
 }
-
 .name-container{
     width: 100%;
     display: flex;
@@ -170,7 +146,6 @@
     align-items: center;
     justify-content: space-between;
 }
-
 .name-input-container{
     display: flex;
     flex-direction: column;
@@ -178,7 +153,6 @@
     width: 50%;
     gap: 5px;
 }
-
 .name-input-container input{
     width: 80%;
     padding: 7px;
@@ -210,9 +184,6 @@
 .save-btn:hover{
     background-color: rgb(34, 124, 202);
 }
-
-
-/* ---------------------- Employee List ----------------------- */
 
 .addBtn-list-container{
     width: 100%;

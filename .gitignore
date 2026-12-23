@@ -1,0 +1,19 @@
+# Secrets (DB password etc.) - never commit
+secrets.properties
+application-local.properties
+.env
+*.pem
+*.key
+
+# Build output
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
